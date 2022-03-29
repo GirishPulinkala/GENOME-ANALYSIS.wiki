@@ -10,5 +10,6 @@
 
 ## PIPELINE
 
-![project_plan drawio (1)](https://user-images.githubusercontent.com/98015303/160600237-b67c26d2-10a0-4c93-ab09-d5b8e106e1a2.png)
+
+![project_plan drawio (2)](https://user-images.githubusercontent.com/98015303/160604576-8d3b0ba2-3882-47a5-8cda-5be96b74618f.png)
 
