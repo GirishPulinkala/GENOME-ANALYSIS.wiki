@@ -51,6 +51,7 @@ BAM file is the compressed binary representation of the SAM file, they contain t
 [Didn’t count SNPs in paper 5. But according to the samtool’s GitHub, ‘VCF contains meta-information lines, a header line, and then data lines each containing information about a position in the genome.’ And BCF is the compressed.]
 
 
+![image](https://user-images.githubusercontent.com/98015303/169507408-35e85a54-dd65-4bd3-809c-1ff7800e61af.png)
 
 N50 means the sequence length of the shortest contig at 50% of the total genome length. N90 is 90%. Longer N50 may indicate a better assembly quality, but it’s not absolute. When summarizing quality, a fine way might be to compare with the ‘correct assembly’, but it usually doesn’t exist. So, it is better to combine the result of every measurement together.
 
