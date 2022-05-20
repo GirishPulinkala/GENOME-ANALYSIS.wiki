@@ -12,7 +12,7 @@ According to the FastQC report, there could be some issues. My data is trimmed, 
 ![image](https://user-images.githubusercontent.com/98015303/169506517-996b09f8-2a4e-4d6c-9efa-e10734b034bd.png)
 
 
-I implement trimmamotic on SRR6040095_scaffold_06.1 and 06.2, using the paired end mode (PE), remove bases with quality below 3 started from 5’ end (LEADING:3), remove bases with quality below 3 started from 3’ end (TRAILING:3), set the size of sliding window to 4, and cutoff when average quality below 20 (SLIDINGWINDOW:4:20), if reads after cutoff is shorter than 50bp, discard this read (MINLEN:50).
+I implement trimmamotic on SRR6040095_scaffold_10.1 and 10.2, using the paired end mode (PE), remove bases with quality below 3 started from 5’ end (LEADING:3), remove bases with quality below 3 started from 3’ end (TRAILING:3), set the size of sliding window to 4, and cutoff when average quality below 20 (SLIDINGWINDOW:4:20), if reads after cutoff is shorter than 50bp, discard this read (MINLEN:50).
 
 The result shows like: Input Read Pairs: 2768706 Both Surviving: 2634801 (95.16%) Forward Only Surviving: 36149 (1.31%) Reverse Only Surviving: 83525 (3.02%) Dropped: 14231 (0.51%)
 
